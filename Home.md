@@ -1,6 +1,6 @@
 Welcome to the MeiWidgetView wiki!
 
-初始版本v0.0.1
+### 初始版本v0.0.1
 
 新增
 
@@ -9,3 +9,7 @@ Welcome to the MeiWidgetView wiki!
 3. 弹跳小球
 4. 扩散圆（主题切换）
 5. 炫酷的路径
+
+## v0.0.7新增仿头条小视频拖拽控件
+
+
