@@ -1,15 +1,42 @@
-Welcome to the MeiWidgetView wiki!
+### Welcome to the MeiWidgetView wiki!
 
-### 初始版本v0.0.1
+欢迎发邮件或者提issue。
 
-新增
+## v0.0.7版本新增了什么控件？
 
-1. 滚动视差
-2. 直播间送爱心
-3. 弹跳小球
-4. 扩散圆（主题切换）
-5. 炫酷的路径
+新增了仿头条小视频拖拽控件（VideoDragRelativeLayout）
 
-## v0.0.7新增仿头条小视频拖拽控件
+### 1、特性
 
+-  随触摸移动相应的平移缩放
+-  支持子控件消费事件
+-  转场或自带的关闭动画
+
+### 2、优化
+
+-  平移，缩放的参数做了相应的调整，防止拖拽过程中视频（图片）变形
+
+## v0.0.6版本新增了什么控件？
+
+新增了仿百度浏览器图片拖拽控件（PhotoDragRelativeLayout）
+
+### 1、特性
+
+-  手指拖动背景渐隐
+-  配置临界值恢复或关闭动画
+-  支持委托方式扩展线性布局、帧布局以及约束布局等
+
+## v0.0.5版本修复JitPack下拉代码失败
+
+## v0.0.1~v0.0.4新增了哪些控件？
+
+### 1、控件
+
+-  文字路径（MeiTextPathView）
+-  弹跳小球（BounceBallView）
+-  扩散圆（主题切换）（MeiRippleView）
+-  酷炫的路径（MeiLinePathView）
+-  MEI-图片滚动视差控件（MeiScrollParallaxView）
+-  MEI-直播间送爱心（MeiHeartView）
+-  Mei-selector控件集（Radius系列）
 
