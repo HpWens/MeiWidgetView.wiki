@@ -10,7 +10,7 @@
 
 -  viewpager左右滑动冲突
 -  子控件消费事件，遍历整个父控件树
--  viewpager消失平移动画异常
+-  优化消失平移动画异常（setX方法替换成setTranslationX方法）
 
 ## v0.0.7版本新增了什么控件？
 
