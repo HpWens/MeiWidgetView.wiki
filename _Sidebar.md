@@ -1,3 +1,8 @@
 - [home](https://github.com/HpWens/MeiWidgetView/wiki)
 - reference article
   -  [MeiTextPathView](https://blog.csdn.net/totond/article/details/79375200)
+  -  [BounceBallView](https://blog.csdn.net/totond/article/details/79375200)
+  -  [MeiRippleView](https://blog.csdn.net/u011387817/article/details/79604418)
+  -  [MeiLinePathView](https://blog.csdn.net/u011387817/article/details/78817827)
+  -  [MeiScrollParallaxView](https://blog.csdn.net/u012551350/article/details/79275773)
+  -  [MeiHeartView](https://blog.csdn.net/u012551350/article/details/78168459)
