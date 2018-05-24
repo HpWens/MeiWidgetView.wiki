@@ -1,10 +1,2 @@
-v0.0.2版本新增shape控件集
-
-xml布局实现selector功能
-
-v0.0.3仿百度浏览器图片拖拽控件
-
-v0.0.4~v0.0.6修复jitpack仓库代码依赖失败
-
-上传相关的配置文件
+[历史版本介绍看这里](https://github.com/HpWens/MeiWidgetView/wiki)
 
