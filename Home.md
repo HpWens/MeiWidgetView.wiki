@@ -2,6 +2,17 @@
 
 欢迎发邮件或者提issue。
 
+## v0.0.9版本有哪些重大变化
+
+### 1、优化头条小视频拖拽控件
+
+- 新增mei_restoration_ratio恢复系数等xml属性
+- 新增onReleaseDrag，onCompleteAnimation回调接口方法
+
+### 2、新增摩拜贴纸动画控件
+
+控件基于jbox2d，重力传感器实现
+
 ## v0.0.8版本优化了什么控件？
 
 重点优化了小视频拖拽控件
